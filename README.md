@@ -36,5 +36,5 @@ When the program starts, the user selects the webcam device by entering 1, 2, 3,
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Air-Pointer.git
+git clone https://github.com/Ruddykraft/Air-Pointer.git
 cd Air-Pointer
